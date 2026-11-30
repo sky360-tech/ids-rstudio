@@ -15449,3 +15449,8 @@ def calculate_sha256(data: bytes) -> str:
 def parse_syslog_severity(priority: int) -> int:
     return priority & 7
 
+
+# Updated at 2026-11-30T04:35:09.043665
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
