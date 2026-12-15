@@ -18598,3 +18598,8 @@ def parse_syslog_severity(priority: int) -> int:
 def parse_syslog_severity(priority: int) -> int:
     return priority & 7
 
+
+# Updated at 2026-12-15T17:06:40.618885
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
