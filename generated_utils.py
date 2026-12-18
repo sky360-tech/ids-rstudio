@@ -19122,3 +19122,8 @@ def calculate_sha256(data: bytes) -> str:
     import hashlib
     return hashlib.sha256(data).hexdigest()
 
+
+# Updated at 2026-12-18T03:04:40.260330
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
