@@ -19677,3 +19677,8 @@ def calculate_sha256(data: bytes) -> str:
 def xor_encrypt(data: bytes, key: int) -> bytes:
     return bytes([b ^ key for b in data])
 
+
+# Updated at 2026-12-21T02:46:20.057233
+def parse_syslog_severity(priority: int) -> int:
+    return priority & 7
+
